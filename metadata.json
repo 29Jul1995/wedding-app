@@ -1,0 +1,6 @@
+{
+  "name": "UndanganKu - Platform Undangan Digital",
+  "description": "SaaS Platform Pembuatan Web Undangan Digital Multi-User dengan SQLite, Kustomisasi Tema Dinamis, RSVP & Buku Tamu Interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
